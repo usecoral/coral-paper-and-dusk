@@ -2,9 +2,13 @@
 
 Coral's own window that follows your Mac: Paper in Light, Dusk in Dark, with one blue accent for both.
 
-![Paper and Dusk in Coral Terminal](preview.png)
+![Coral Terminal on Paper and Dusk, in Light](preview.png)
 
-A layout for [Coral Terminal](https://usecoral.app). The picture is drawn by Coral from these files, with sample agents.
+In Dark:
+
+![Coral Terminal on Paper and Dusk, in Dark](screenshots/dark.png)
+
+A layout for [Coral Terminal](https://usecoral.app). Real screenshots of Coral Terminal on Paper and Dusk, with Coral's sample projects.
 
 ## Install
 
@@ -22,6 +26,7 @@ Coral checks it and shows a card before anything is added. **Undo** takes it out
 
 - `layouts/paper-and-dusk.json`: Coral's arrangement, Paper for Light and Dusk for Dark, accent `#3f7fd8`.
 - `themes/paper.json` and `themes/dusk.json`: the two themes it switches between.
+- `screenshots/`: the Dark screenshot.
 - `RECIPE.md`: the brief an agent can rebuild it from with an empty folder.
 
 ## What it can do
