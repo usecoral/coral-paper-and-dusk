@@ -1,0 +1,17 @@
+{
+  "name": "paper-and-dusk", "api": 2,
+  "title": "Paper and Dusk",
+  "root": { "id": "root", "type": "row", "theme": {"dark":"dusk","light":"paper"}, "colors": {"accent":"#3f7fd8"}, "terminal_padding": [10,8], "children": [
+    { "id": "sidebar", "type": "block", "content": "coral/sidebar" },
+    { "id": "work", "type": "column", "children": [
+      { "id": "bar", "type": "block", "content": "coral/topbar" },
+      { "id": "work-body", "type": "row", "children": [
+        { "id": "main", "type": "block", "content": "coral/canvas" },
+        { "id": "inspector", "type": "block", "content": "coral/inspector" } ] } ] } ] },
+  "sidebar": ["coral/project-header", "coral/new-agent", "coral/overview", "coral/tabs", "coral/projects"],
+  "topbar": {
+    "leading": ["coral/sidebar-toggle"],
+    "center": ["coral/search"],
+    "trailing": ["coral/pick", "coral/updates", "coral/usage", "coral/needs-you", "coral/servers", "coral/connections", "coral/inspector-toggle"]
+  }
+}
